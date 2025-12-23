@@ -1,0 +1,212 @@
+[
+    {
+        "id": 7453,
+        "type": "host-to-guest",
+        "status": "published",
+        "rating": null,
+        "channel": "airbnb",
+        "publicReview": "Shane and family are wonderful! Would definitely host again :)",
+        "reviewCategory": [
+            {
+                "category": "cleanliness",
+                "rating": 10
+            },
+            {
+                "category": "communication",
+                "rating": 10
+            },
+            {
+                "category": "respect_house_rules",
+                "rating": 10
+            }
+        ],
+        "submittedAt": "2020-08-21 22:45:14",
+        "guestName": "Shane Finkelstein",
+        "listingName": "2B N1 A - 29 Shoreditch Heights"
+    },
+    {
+        "id": 7454,
+        "type": "guest-to-host",
+        "status": "published",
+        "rating": 5,
+        "channel": "airbnb",
+        "publicReview": "The apartment was exactly as described. Great location and very clean. Highly recommended!",
+        "reviewCategory": [
+            {
+                "category": "cleanliness",
+                "rating": 5
+            },
+            {
+                "category": "communication",
+                "rating": 5
+            },
+            {
+                "category": "check_in",
+                "rating": 5
+            },
+            {
+                "category": "accuracy",
+                "rating": 5
+            },
+            {
+                "category": "location",
+                "rating": 5
+            },
+            {
+                "category": "value",
+                "rating": 5
+            }
+        ],
+        "submittedAt": "2024-01-15 10:30:00",
+        "guestName": "Alice Johnson",
+        "listingName": "2B N1 A - 29 Shoreditch Heights"
+    },
+    {
+        "id": 7455,
+        "type": "guest-to-host",
+        "status": "published",
+        "rating": 4,
+        "channel": "booking.com",
+        "publicReview": "Nice place, but a bit noisy at night. The host was very responsive though.",
+        "reviewCategory": [
+            {
+                "category": "cleanliness",
+                "rating": 5
+            },
+            {
+                "category": "communication",
+                "rating": 5
+            },
+            {
+                "category": "check_in",
+                "rating": 4
+            },
+            {
+                "category": "accuracy",
+                "rating": 4
+            },
+            {
+                "category": "location",
+                "rating": 3
+            },
+            {
+                "category": "value",
+                "rating": 4
+            }
+        ],
+        "submittedAt": "2023-11-05 14:15:00",
+        "guestName": "Bob Smith",
+        "listingName": "1B N1 B - 12 Hackney Road"
+    },
+    {
+        "id": 7456,
+        "type": "guest-to-host",
+        "status": "published",
+        "rating": 2,
+        "channel": "airbnb",
+        "publicReview": "Had issues with the heating. Took a day to fix. Not ideal for winter.",
+        "reviewCategory": [
+            {
+                "category": "cleanliness",
+                "rating": 4
+            },
+            {
+                "category": "communication",
+                "rating": 3
+            },
+            {
+                "category": "check_in",
+                "rating": 5
+            },
+            {
+                "category": "accuracy",
+                "rating": 2
+            },
+            {
+                "category": "location",
+                "rating": 4
+            },
+            {
+                "category": "value",
+                "rating": 2
+            }
+        ],
+        "submittedAt": "2023-12-20 09:00:00",
+        "guestName": "Charlie Brown",
+        "listingName": "2B N1 A - 29 Shoreditch Heights"
+    },
+    {
+        "id": 7457,
+        "type": "guest-to-host",
+        "status": "published",
+        "rating": 5,
+        "channel": "vrbo",
+        "publicReview": "Amazing stay! The view was spectacular and the amenities were top notch.",
+        "reviewCategory": [
+            {
+                "category": "cleanliness",
+                "rating": 5
+            },
+            {
+                "category": "communication",
+                "rating": 5
+            },
+            {
+                "category": "check_in",
+                "rating": 5
+            },
+            {
+                "category": "accuracy",
+                "rating": 5
+            },
+            {
+                "category": "location",
+                "rating": 5
+            },
+            {
+                "category": "value",
+                "rating": 5
+            }
+        ],
+        "submittedAt": "2024-02-01 18:45:00",
+        "guestName": "Diana Ross",
+        "listingName": "Penthouse - 88 Canary Wharf"
+    },
+    {
+        "id": 7458,
+        "type": "guest-to-host",
+        "status": "published",
+        "rating": 3,
+        "channel": "booking.com",
+        "publicReview": "Location is good but the furniture is a bit worn out.",
+        "reviewCategory": [
+            {
+                "category": "cleanliness",
+                "rating": 3
+            },
+            {
+                "category": "communication",
+                "rating": 4
+            },
+            {
+                "category": "check_in",
+                "rating": 5
+            },
+            {
+                "category": "accuracy",
+                "rating": 3
+            },
+            {
+                "category": "location",
+                "rating": 5
+            },
+            {
+                "category": "value",
+                "rating": 3
+            }
+        ],
+        "submittedAt": "2023-10-10 11:20:00",
+        "guestName": "Edward Norton",
+        "listingName": "1B N1 B - 12 Hackney Road"
+    }
+]
